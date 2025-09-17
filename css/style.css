@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+
+.card{
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    width: 330px;
+    height: 185px;
+    border-radius: 30px;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+h1{
+    color: #fff;
+    font-family: sans-serif;
+    padding-top: 7px;
+    padding-left: 20px;
+}
+
+
+#cur{
+    color: #fff;
+    font-family: sans-serif;
+    padding-top: 18px;
+    padding-left: 20px;
+}
+
+
+img{
+    width: 50px;
+    height: 40px;
+    padding-top: 13px;
+    padding-right: 20px;
+}
+
+
+.card-left-fotter{
+    gap: 90px;
+    display: flex;
+    color: #fff;
+    padding-top: 150px;
+    position: absolute;
+    left: 20px;
+    font-family: sans-serif;
+}
